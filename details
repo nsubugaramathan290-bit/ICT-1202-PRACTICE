@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main() {
+    printf("Name: Nsubuga Ramathan\n");
+    printf("Reg No: VU-BIT-2607-4568-DAY\n");
+    printf("Course: Bachelor of Information Technology\n");
+    return 0;
+}
